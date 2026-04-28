@@ -1,0 +1,27 @@
+# Backup / eigene Sicherungen
+backup/
+sicherungen/
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+
+# VS Code (optional, je nach Geschmack)
+.vscode/
+
+# Logs
+*.log
+
+# Node.js (falls du später damit arbeitest)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build/Output (falls du später bundlest)
+dist/
+build/
+
+# Environment-Dateien (wichtig für spätere Projekte)
+.env
+.env.local
